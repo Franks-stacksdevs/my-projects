@@ -1,0 +1,68 @@
+.box-1{
+    width: 20rem;
+    height: 20rem;
+    background-color: yellow;
+    border-radius: 50%;
+    margin-left: 3rem;
+    transform: translateX(5rem);
+    transform: translateY(5rem);
+}
+.box-2{
+    width: 20rem;
+    min-height: 20rem;
+    background-color: blueviolet;
+    margin-top: 5rem;
+    animation: stacking 4s ease-in-out  infinite forwards ;
+    
+}
+.box-3{
+    width:20rem;
+    height:20rem;
+    background-color: rgb(8, 8, 184);
+    transition: all 0.6s ease-in-out;
+}
+.box-3:hover{
+        transform: rotate(69deg);
+
+
+}
+
+.box-4{
+    width: 20rem;
+    height:20rem;
+    background-color: #8f2e44;
+    margin: 4rem;
+    animation: spin 10s ease-in-out infinite forwards;
+}
+
+
+@keyframes stacking{
+         0%{
+        transform:translateX(-200px);
+        opacity: 0;
+
+    }
+    100%{
+    transform: translateX(0);
+    opacity: 1;
+    }
+}
+
+@keyframes spin{
+    0%{ transform: rotate(0deg);
+
+    }
+    25%{
+        transform: rotate(90deg);
+    }
+    50%{
+        transform: rotate(180deg);
+    }
+    75%{
+        transform: rotate(270deg);
+    }
+    100%{
+        transform: rotate(360deg);
+    }
+
+}

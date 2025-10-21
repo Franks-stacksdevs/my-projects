@@ -1,0 +1,55 @@
+@import url('https://fonts.googleapis.com/css2?family=Libertinus+Keyboard&display=swap');
+
+
+
+section{
+  width: 20rem;
+  height: 20rem;
+  background-color: blue;
+  background-position:absolute;
+
+}
+
+
+
+.libertinus-keyboard-regular {
+  font-family: "Libertinus Keyboard", system-ui;
+  font-weight: 20;
+  font-style: normal;
+}
+div{
+  width: 20rem;
+  height: 10rem;
+  background:pink;
+  margin-left: 10rem;
+  margin-right: 20rem;
+  padding: 4px 5px 7px 4px;
+  padding:top 15px;
+  border-width: 6px;
+  border-style: solid;
+  border-color: black;
+  transition: all 2s ease-in-out;
+  position: relative;
+  bottom: 10rem;
+  
+}
+div:hover{
+  background-color: blueviolet;
+
+}
+
+section{
+   width: 10rem;
+  height: 10rem;
+  background: #000;
+  border-width: 5px;
+  border-style: solid;
+  border-color: blue;
+  margin-bottom: 10px;
+  transition: background2s ease-in-out;
+}
+
+
+p{
+  color: black;
+}

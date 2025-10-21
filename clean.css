@@ -1,0 +1,58 @@
+
+
+.container{
+    width: 100%;
+    height: 100%;
+    position: relative;
+}
+
+img{
+    object-fit: cover;
+    width: fit-content;
+}
+
+.overlay{
+    background:rgba(0,0,0,0.5);
+    position: absolute;
+    z-index: 20;
+    inset: 0;
+    top:0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+.yellow{
+    background: yellow;
+    width: 10rem;
+    height: 10rem;
+    
+}
+.blue{
+    background: blue;
+    width: 10rem;
+    height: 10rem;
+    flex-shrink: 2;
+}
+.red{
+    background: red;
+    width: 10rem;
+    height: 10rem;
+    align-self: flex-end;
+    
+    
+}
+
+.purple{
+    background:purple ;
+    width: 10rem;
+    height: 10rem;
+}
+
+section{
+    display: flex;
+    width: 14rem;
+    justify-content: center;
+    flex-wrap: wrap;
+    width: 50rem;
+    border: 2px solid red;
+}
